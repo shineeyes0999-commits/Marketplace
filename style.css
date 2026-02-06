@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+        color: #fff;
+}
+
+
+
+.hero {
+    padding: 30px 60px;
+    background-image: url(./bg.png)   ;
+
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    color: #fff;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu li {
+    cursor: pointer;
+    opacity: 0.8;
+    color: #959595;
+}
+
+.menu li:hover {
+    opacity: 1;
+}
+
+.search {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: none;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+.text h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #76b900;
+    color: #000;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.image img {
+    max-width: 500px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px;
+}
+
+
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+
+
+.card img {
+   width: 260px;
+   height: 160px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #000;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.card a{
+    text-decoration: none;
+    color: #454545;
+}
+
+.card span{
+    color:#76b900
+}
+
+ h1{
+ text-align: center;
+    color: #000;
+    padding: 15px 15px;
+}
+
+.info-content {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+
+
+.info-text h1{
+    color: #76b900;
+    text-align: start;
+    font-size: 48px;
+    
+}
+
+.info-text p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    width: 633px;
+    height: 140px;
+    color: #000;
+     text-align: start;
+     font-size: 18px;
+}
+
+
+.read-btn {
+    padding: 10px 25px;
+    color: #000000;
+    background-color:#76b900;
+     text-align: start;
+}
+
+
+.foater{
+   background-color:  #fff;
+   color: #000;
+   padding: 30px 30px;
+}
+
+.foater p{
+    display: flex;
+    color: #414141;
+    text-align: center;
+    align-items: center;
+    justify-content: end;
+}
